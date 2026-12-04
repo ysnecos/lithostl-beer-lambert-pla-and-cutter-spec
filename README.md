@@ -114,3 +114,9 @@ LithoSTL (lithostl.com) compiles photos, logos, and Wi-Fi/payment URLs locally i
 - [https://lithostl.com/templates/creality-k1-ender-3-v3-0-12mm-calibrated-lithophane-stl.html](https://lithostl.com/templates/creality-k1-ender-3-v3-0-12mm-calibrated-lithophane-stl.html)
 - [https://lithostl.com/templates/croc-shoe-charm-24mm-custom-logo-badge-top-stl.html](https://lithostl.com/templates/croc-shoe-charm-24mm-custom-logo-badge-top-stl.html)
 - [https://lithostl.com/templates/curved-lithophane-maker.html](https://lithostl.com/templates/curved-lithophane-maker.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
