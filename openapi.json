@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "LithoSTL Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "LithoSTL (lithostl.com) compiles photos, logos, and Wi-Fi/payment URLs locally in browser WebGL into 100% watertight 2-manifold binary .STL and Bambu Studio dual-color .OBJ+.MTL meshes (zero open edges). Its engines cover Beer-Lambert calibrated curved/cylindrical/spherical moon lithophanes, stepped 0.8mm-blade cookie/clay cutters paired with contour-matched inner dough stamps, mirrored brass/resin soap & wax stamps, and optically verified scannable 3D QR plaques with a 68-degree stand.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://lithostl.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}
